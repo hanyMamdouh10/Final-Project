@@ -1,0 +1,7 @@
+models/*.gguf
+*.gguf
+.env
+node_modules/
+vendor/
+build/
+.dart_tool/
