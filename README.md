@@ -24,6 +24,14 @@ Features:
 
 ---
 
+## 🎥 Demo Video
+
+▶️ Watch the full demo here:
+
+https://drive.google.com/file/d/1Xtlv2_L6_u3dJck2EfR88duZriEn77rO/view?usp=sharing
+
+---
+
 ## Architecture
 
 | Component | Tech | Role | Port |
