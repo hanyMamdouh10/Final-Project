@@ -77,7 +77,7 @@ https://drive.google.com/file/d/1Xtlv2_L6_u3dJck2EfR88duZriEn77rO/view?usp=shari
 ### 1. Clone the project
 
 ```bash
-git clone https://github.com/hanyMamdouh22/Final-Project.git
+git clone https://github.com/hanyMamdouh10/Final-Project.git
 cd Final-Project
 ```
 
@@ -182,3 +182,9 @@ Final-Project/
 └── models/                       ← Model file (not pushed to GitHub)
     └── Qwen2.5-7B-Instruct.Q4_K_M.gguf
 ```
+
+---
+
+## Credit
+
+This repository is a copy of the original project [shahdayman6/Final-Project](https://github.com/shahdayman6/Final-Project). All credit for the original work goes to its author.
