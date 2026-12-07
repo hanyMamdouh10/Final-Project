@@ -182,9 +182,3 @@ Final-Project/
 └── models/                       ← Model file (not pushed to GitHub)
     └── Qwen2.5-7B-Instruct.Q4_K_M.gguf
 ```
-
----
-
-## Credit
-
-This repository is a copy of the original project [shahdayman6/Final-Project](https://github.com/shahdayman6/Final-Project). All credit for the original work goes to its author.
