@@ -24,7 +24,7 @@ Features:
 
 ---
 
-##  Demo Video
+## Demo Video
 
 -> Watch the full demo here:
 
@@ -182,3 +182,10 @@ Final-Project/
 └── models/                       ← Model file (not pushed to GitHub)
     └── Qwen2.5-7B-Instruct.Q4_K_M.gguf
 ```
+
+
+---
+
+## Credit
+
+This repository is a copy of the original SmartPDF capstone project by [@shahdayman6](https://github.com/shahdayman6/Final-Project), kept with its full commit history. I was the team and security lead on the project.
