@@ -77,8 +77,8 @@ https://drive.google.com/file/d/1Xtlv2_L6_u3dJck2EfR88duZriEn77rO/view?usp=shari
 ### 1. Clone the project
 
 ```bash
-git clone https://github.com/hanyMamdouh10/Final-Project.git
-cd Final-Project
+git clone https://github.com/hanyMamdouh10/smartpdf-isolated-stack.git
+cd smartpdf-isolated-stack
 ```
 
 ### 2. Download the model (~4.4GB) — one-time setup
@@ -158,7 +158,7 @@ flutter run -d android   # Android Emulator
 ## Project Structure
 
 ```
-Final-Project/
+smartpdf-isolated-stack/
 ├── docker-compose.yml
 ├── backend/                      ← Laravel API
 │   ├── app/Http/Controllers/
